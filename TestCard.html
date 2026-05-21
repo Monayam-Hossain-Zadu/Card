@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Profile Card UI</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  <style>
+    body {
+      background: #232323;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+    .profile-card {
+      width: 340px;
+      background: #232323;
+      border-radius: 36px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.33);
+      padding: 26px 0 24px 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #fafafa;
+      margin: 24px;
+      position: relative;
+    }
+    .profile-photo {
+      width: 220px;
+      height: 320px;
+      border-radius: 32px;
+      overflow: hidden;
+      background: #313136;
+      margin-bottom: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .profile-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .profile-name {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .profile-name .fa-check-circle {
+      color: #3ca3ff;
+      font-size: 1.03rem;
+    }
+    .profile-desc {
+      font-size: 1.04rem;
+      color: #e2e2e2;
+      text-align: center;
+      margin-bottom: 22px;
+      margin-left: 16px;
+      margin-right: 16px;
+    }
+    .profile-stats {
+      display: flex;
+      justify-content: center;
+      gap: 36px;
+      color: #b1b1b9;
+      font-size: 1.06rem;
+      margin-bottom: 22px;
+    }
+    .profile-stats span {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .profile-stats .fa-user,
+    .profile-stats .fa-table-cells-large {
+      font-size: 1.06rem;
+    }
+    .follow-btn {
+      padding: 10px 32px;
+      background: #fafafc;
+      color: #232323;
+      border: none;
+      border-radius: 28px;
+      font-size: 1.08rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.18s, color 0.18s;
+      box-shadow: 0 1px 6px rgba(50,50,60,0.08);
+    }
+    .follow-btn:hover {
+      background: #3ca3ff;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <div class="profile-card">
+    <div class="profile-photo">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=facearea&w=600&h=800&facepad=2.5" alt="Sola Marcos" />
+    </div>
+    <div class="profile-name">
+      Sola Marcos
+      <i class="fas fa-check-circle"></i>
+    </div>
+    <div class="profile-desc">
+      A Product Designer who loves creating experiences for everyone.
+    </div>
+    <div class="profile-stats">
+      <span><i class="fa-regular fa-user"></i>31K</span>
+      <span><i class="fa-regular fa-table-cells-large"></i>42</span>
+    </div>
+    <button class="follow-btn">Follow +</button>
+  </div>
+</body>
+</html>
